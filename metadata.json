@@ -1,0 +1,6 @@
+{
+  "name": "MedQueue Hospital System",
+  "description": "IoT-Based Smart Queue and Token Management System with real-time doctor queues, normal SMS notifications, and ESP32 LCD/buzzer hardware integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
